@@ -8,7 +8,15 @@
 
 AI 기반 개발 워크플로를 구축하고, 실제 상용 게임에서 그 가능성을 검증합니다.
 
-**Roblox Live Service · 320K+ Unique Players · 28K+ DAU · 1.2K+ Peak CCU · Zero Ad Spend**
+### Featured Live Service — [Kawaii Claw Machine Arcade](https://www.roblox.com/games/124965214217779)
+> **Co-Developer (2-Person Indie Team)** · `Roblox` · `Luau` · `Live-Ops`  
+> 다국어 로컬라이징 · 지표 기반 라이브옵스 및 수익화 설계
+
+<div align="center">
+  <a href="https://www.roblox.com/games/124965214217779">
+    <img src="./asset/kpi-card.svg" alt="Kawaii Claw Machine Arcade Metrics" width="100%" />
+  </a>
+</div>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-PDF-D97757?style=flat-square&logo=readdotcv&logoColor=white)](https://github.com/WooShinHui/WooShinHui/blob/main/asset/AI_Engineer.pdf)
 [![Demo](https://img.shields.io/badge/Demo-YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=e7tsqP_GTtQ)
