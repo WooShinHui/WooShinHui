@@ -6,6 +6,10 @@
 
 **반복되는 병목**을 찾아 **도구로 해결**하고, **토큰과 시간으로 측정**합니다.
 
+AI 기반 개발 워크플로를 구축하고, 실제 상용 게임에서 그 가능성을 검증합니다.
+
+**Roblox Live Service · 320K+ Unique Players · 28K+ DAU · 1.2K+ Peak CCU · Zero Ad Spend**
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-PDF-D97757?style=flat-square&logo=readdotcv&logoColor=white)](https://github.com/WooShinHui/WooShinHui/blob/main/asset/AI_Engineer.pdf)
 [![Demo](https://img.shields.io/badge/Demo-YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=e7tsqP_GTtQ)
 
@@ -97,7 +101,7 @@ learning: Python Backend
 
 | What | Impact |
 |---|---|
-| `2026.11` | AI 에이전트로 로블록스 게임 2종 출시 (개발 약 2주) · 1종이 출시 약 3주 만에 최고 동접 **1,200명** 달성, 유저 수 160,000명 · 누적 플레이 시간 50,000시간 달성, 한국 급상승 인기 랭킹 2위, 국내 · 해외 투자사로부터 **투자 제안**  |
+| `2026.11` | AI 에이전트로 로블록스 게임 2종 출시 (개발 약 2주) · 1종이 출시 약 3주 만에 최고 동접 **1,200명** 달성, 유저 수 320,000명 · 누적 플레이 시간 120,000시간 달성, 한국 급상승 인기 랭킹 2위, 국내 · 해외 투자사로부터 **투자 제안**  |
 | BM25·임베딩·리랭커 검색 도구 | (동일 질문)토큰 **27.9만 → 17.9만** |
 | 고정 6개 질문 A/B 테스트 | 총 토큰 **8~47%↓** |
 | 협업자와 개발자의 토큰 격차 축소 | **1.63배 → 1.28배** |
@@ -126,7 +130,7 @@ learning: Python Backend
 
 | 시기 | 내용 |
 |---|---|
-| `2026.11` | 로블록스 게임 출시 (2종) 출시 약 3주 만에 누적 플레이 50,000 시간, 유저 수 160,000명 달성 (개발 기간 약 2주) |
+| `2026.11` | 로블록스 게임 출시 (2종) 출시 약 3주 만에 누적 플레이 120,000 시간, 유저 수 320,000명 달성 (개발 기간 약 2주) |
 | `2026.10` | 카카오임팩트 AI TOP 100 참가 · 프롬프트 캐싱으로 약 **$140** 절감 |
 | `2026.08` | AWS Quick 교육 · 실습 발표 약 30명 중 **1위** |
 | `2026.02` | AI-POT 프롬프트 활용능력 1급 · 고득점 베타테스터 · 한국생산성본부(KPC) |
