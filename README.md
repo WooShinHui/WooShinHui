@@ -9,7 +9,7 @@
 AI 기반 개발 워크플로를 구축하고, 실제 상용 게임에서 그 가능성을 검증합니다.
 
 ### Featured Live Service — [Kawaii Claw Machine Arcade](https://www.roblox.com/games/124965214217779)
-> **Co-Developer (2-Person Indie Team)** · `Roblox` · `Luau` · `Live-Ops`  
+> **2-Person Indie Team · 개발 인프라 단독 구축** · `Roblox` · `Luau` · `Live-Ops`  
 > 다국어 로컬라이징 · 지표 기반 라이브옵스 및 수익화 설계
 
 <div align="center">
@@ -61,7 +61,7 @@ learning: Python Backend
 </details>
 
 <details>
-<summary><b>Canvas MCP</b> · <code> 약 3시간 → 20분 </code></summary>
+<summary><b>Canvas MCP</b> · <code> 약 3시간 → 20분 (추정) </code></summary>
   
 **Code:** [canvas-agent-mcp](https://github.com/WooShinHui/canvas-agent-mcp)
 
@@ -87,7 +87,7 @@ learning: Python Backend
 
 - **문제:** 색칠과 스티커가 쌓일수록 객체별 DrawCall이 누적되어 저사양 기기에서 프레임 저하
 - **해결:** 그래픽을 RenderTexture에 그린 뒤 객체를 정리해 DrawCall 누적 차단
-- **결과:** DrawCall 감소로 21fps->61fps까지 방어
+- **결과:** DrawCall 감소로 21fps → 61fps로 개선
 
 </details>
 
@@ -110,8 +110,8 @@ learning: Python Backend
 
 | What | Impact |
 |---|---|
-| `2026.11` | AI 에이전트로 로블록스 게임 2종 출시 (개발 약 2주) · 1종이 최고 동접 **<!--m:ccu-->1,270<!--/m-->명** 달성, 유저 수 <!--m:players-->496,000<!--/m-->명 · 누적 플레이 시간 <!--m:hours-->264,000<!--/m-->시간 달성, 한국 급상승 인기 랭킹 2위, 국내 · 해외 투자사로부터 **투자 제안**  |
-| BM25·임베딩·리랭커 검색 도구 | (동일 질문)토큰 **27.9만 → 17.9만** |
+| `2026.11 ~ 현재` | AI 에이전트로 로블록스 게임 2종 출시 (개발 약 2주) · 1종이 최고 동접 **<!--m:ccu-->1,270<!--/m-->명** 달성, 유저 수 <!--m:players-->496,000<!--/m-->명 · 누적 플레이 시간 <!--m:hours-->264,000<!--/m-->시간 달성, 한국 급상승 인기 랭킹 2위, 국내 · 해외 투자사로부터 **투자 제안**  |
+| BM25·임베딩·리랭커 검색 도구 | (동일 질문)토큰 **27.2만 → 17.9만** |
 | 고정 6개 질문 A/B 테스트 | 총 토큰 **8~47%↓** |
 | 협업자와 개발자의 토큰 격차 축소 | **1.63배 → 1.28배** |
 | RAG 미호출 추적, Hook으로 호출 강제 | **11/15세션** 발견 |
@@ -139,7 +139,7 @@ learning: Python Backend
 
 | 시기 | 내용 |
 |---|---|
-| `2026.11` | 로블록스 게임 출시 (2종) 누적 플레이 <!--m:hours-->264,000<!--/m--> 시간, 유저 수 <!--m:players-->496,000<!--/m-->명 달성 (개발 기간 약 2주) |
+| `2026.11` | 로블록스 게임 출시 (2종) · 현재 누적 플레이 <!--m:hours-->264,000<!--/m--> 시간, 유저 수 <!--m:players-->496,000<!--/m-->명 달성 (개발 기간 약 2주) |
 | `2026.10` | 카카오임팩트 AI TOP 100 참가 · 프롬프트 캐싱으로 약 **$140** 절감 |
 | `2026.08` | AWS Quick 교육 · 실습 발표 약 30명 중 **1위** |
 | `2026.02` | AI-POT 프롬프트 활용능력 1급 · 고득점 베타테스터 · 한국생산성본부(KPC) |
