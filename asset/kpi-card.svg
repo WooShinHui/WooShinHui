@@ -19,20 +19,20 @@
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
     <circle cx="28" cy="27" r="4" fill="#3fb950" />
     <text x="42" y="31" font-size="11" font-weight="700" fill="#8b949e" letter-spacing="1.5">LIVE PRODUCT METRICS</text>
-    <text id="m-date" x="650" y="30" text-anchor="end" font-size="10" font-weight="500" fill="#6e7681">Updated 2026-12-25</text>
+    <text id="m-date" x="650" y="30" text-anchor="end" font-size="10" font-weight="500" fill="#6e7681">Updated 2026-12-26</text>
     <rect x="666" y="16" width="114" height="22" rx="11" fill="#16291e" stroke="#2ea043" stroke-width="1" />
     <text x="723" y="30" text-anchor="middle" font-size="10" font-weight="700" fill="#3fb950" letter-spacing="1">100% ORGANIC</text>
 
     <rect x="20" y="48" width="178" height="104" rx="10" fill="#161b22" stroke="#21262d" stroke-width="1" />
     <rect x="36" y="48" width="146" height="2" rx="1" fill="#58a6ff" />
     <text x="109" y="74" text-anchor="middle" font-size="11" font-weight="600" fill="#8b949e" letter-spacing="1.2">UNIQUE PLAYERS</text>
-    <text id="m-players" x="109" y="114" text-anchor="middle" font-size="32" font-weight="800" fill="url(#blueText)">500K+</text>
+    <text id="m-players" x="109" y="114" text-anchor="middle" font-size="32" font-weight="800" fill="url(#blueText)">506K+</text>
     <text x="109" y="137" text-anchor="middle" font-size="11" font-weight="500" fill="#6e7681">Total Reach</text>
 
     <rect x="214" y="48" width="178" height="104" rx="10" fill="#161b22" stroke="#21262d" stroke-width="1" />
     <rect x="230" y="48" width="146" height="2" rx="1" fill="#58a6ff" />
     <text x="303" y="74" text-anchor="middle" font-size="11" font-weight="600" fill="#8b949e" letter-spacing="1.2">REVENUE</text>
-    <text id="m-revenue" x="303" y="114" text-anchor="middle" font-size="23" font-weight="800" fill="url(#blueText)">₩6,700,000+</text>
+    <text id="m-revenue" x="303" y="114" text-anchor="middle" font-size="23" font-weight="800" fill="url(#blueText)">₩6,900,000+</text>
     <text x="303" y="137" text-anchor="middle" font-size="11" font-weight="500" fill="#6e7681">Gross Revenue</text>
 
     <rect x="408" y="48" width="178" height="104" rx="10" fill="#161b22" stroke="#21262d" stroke-width="1" />
