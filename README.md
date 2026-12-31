@@ -130,7 +130,7 @@ AI와 함께 개발하며 **의심하고, 반박하고, 좁혀서** 원인을 �
 <a href="./troubleshooting/1_AI-판단에-반박/05_문제를-다시-정의하다.md"><img src="./troubleshooting/img/thumb-05.png" width="32%" alt="AI가 엉뚱한 화면을 고치고 있다 · 긴 끊김 62 → 0번" /></a>
 </p>
 
-<p align="center"><a href="./troubleshooting/README.md"><b>전체 21건 보기</b></a> · AI 판단에 반박 6 · 내 의심에서 시작 12 · 하나씩 좁히기 3</p>
+<p align="center"><a href="./troubleshooting/README.md"><b>전체 12건 보기</b></a> · AI 판단에 반박 4 · 내 의심에서 시작 5 · 하나씩 좁히기 3</p>
 
 > 문제 제기, 의심, 방향 결정은 직접 했고 코드 추적, 구현, 측정은 Claude Code와 함께 했습니다.
 
