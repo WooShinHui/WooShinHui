@@ -128,7 +128,9 @@ learning: Python Backend
 
 <p align="center"><b>🎮 로블록스 게임</b> · <b>⚡ DrawCall 최적화</b></p>
 <p align="center">
-<a href="https://www.youtube.com/shorts/DeemgQx5HHI"><img src="https://i.ytimg.com/vi/NYDJ5ZEf3Xk/hqdefault.jpg" width="48%" alt="Roblox Game" /></a>
+<a href="https://www.youtube.com/shorts/DeemgQx5HHI">
+  <img src="https://i.ytimg.com/vi/DeemgQx5HHI/hqdefault.jpg" width="48%" alt="Roblox Game" />
+</a>
 <a href="https://www.youtube.com/watch?v=cBksAnVZQDg"><img src="https://i.ytimg.com/vi/cBksAnVZQDg/hqdefault.jpg" width="48%" alt="DrawCall Optimization" /></a>
 </p>
 
