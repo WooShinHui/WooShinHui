@@ -122,15 +122,15 @@ learning: Python Backend
 
 ## 🔎 Troubleshooting
 
-AI와 함께 개발하며 **의심하고, 반박하고, 좁혀서** 원인을 찾은 기록입니다. 카드를 누르면 생각의 흐름이 나옵니다.
+AI와 함께 개발하며 **의심하고, 반박하고, 좁혀서** 원인을 찾고, **방법을 직접 설계한** 기록입니다. 카드를 누르면 생각의 흐름이 나옵니다.
 
 <p align="center">
 <a href="./troubleshooting/3_하나씩-좁히기/19_폴리곤인가-드로우콜인가.md"><img src="./troubleshooting/img/thumb-19.png" width="32%" alt="폴리곤인가, 드로우콜인가 · CPU 26.8 → 13.1ms" /></a>
+<a href="./troubleshooting/4_직접-낸-설계/22_회전문으로-로딩-시간을-번다.md"><img src="./troubleshooting/img/thumb-22.png" width="32%" alt="회전문으로 로딩 시간을 번다 · 긴 멈춤 4~7 → 0번" /></a>
 <a href="./troubleshooting/1_AI-판단에-반박/01_레이드-예약이-거부된다.md"><img src="./troubleshooting/img/thumb-01.png" width="32%" alt="예약이 거부되고 숫자가 튄다 · 1,000명 시험 실패 0" /></a>
-<a href="./troubleshooting/1_AI-판단에-반박/05_문제를-다시-정의하다.md"><img src="./troubleshooting/img/thumb-05.png" width="32%" alt="AI가 엉뚱한 화면을 고치고 있다 · 긴 끊김 62 → 0번" /></a>
 </p>
 
-<p align="center"><a href="./troubleshooting/README.md"><b>전체 12건 보기</b></a> · AI 판단에 반박 4 · 내 의심에서 시작 5 · 하나씩 좁히기 3</p>
+<p align="center"><a href="./troubleshooting/README.md"><b>전체 15건 보기</b></a> · AI 판단에 반박 4 · 내 의심에서 시작 5 · 하나씩 좁히기 3 · 직접 낸 설계 3</p>
 
 > 문제 제기, 의심, 방향 결정은 직접 했고 코드 추적, 구현, 측정은 Claude Code와 함께 했습니다.
 
