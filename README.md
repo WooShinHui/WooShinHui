@@ -51,51 +51,79 @@ learning: Python Backend
 
 `TypeScript` `Phaser` `CreateJS` `Canvas 2D` `Android WebView`
 
-<p align="center">
-<img src="./asset/experience/exp-1.png" width="100%" alt="인터랙티브 콘텐츠 50개 이상 개발" />
-<a href="https://github.com/WooShinHui/canvas-agent-mcp"><img src="./asset/experience/exp-2.png" width="49%" alt="Canvas MCP. 약 3시간에서 20분(추정)" /></a>
-<a href="https://github.com/WooShinHui/Whisper-Editor"><img src="./asset/experience/exp-3.png" width="49%" alt="Whisper Editor. 약 15분에서 3분(실측)" /></a>
-<a href="https://www.youtube.com/watch?v=cBksAnVZQDg"><img src="./asset/experience/exp-4.png" width="49%" alt="DrawCall 최적화. 21fps에서 61fps" /></a>
-<img src="./asset/experience/exp-5.png" width="49%" alt="명화퍼즐. 초기 로딩 5초에서 1초" />
-</p>
+<p align="center"><img src="./asset/experience/exp-1.png" width="100%" alt="인터랙티브 콘텐츠 50개 이상. 터치, 색칠, 선 긋기, 드래그앤드롭 등 교육용 인터랙션 개발, Spine·AnimateCC 애니메이션 연동, MVC 패턴 기반 설계" /></p>
 
 <details>
-<summary><b>글로 자세히 보기</b></summary>
+<summary><b>Canvas MCP</b> · <code>약 3시간 → 20분 (추정)</code></summary>
+<br />
 
-#### 인터랙티브 콘텐츠 · `50개+`
+<a href="https://github.com/WooShinHui/canvas-agent-mcp"><img src="./asset/experience/exp-2.png" width="100%" alt="Canvas MCP. 약 3시간에서 20분(추정)" /></a>
 
-- 터치, 색칠, 선 긋기, 드래그앤드롭 등 교육용 인터랙션 개발
-- Spine·AnimateCC 애니메이션 연동
-- MVC 패턴을 기반으로 피드백 대응에 용이한 설계 구축
-
-#### Canvas MCP · `약 3시간 → 20분 (추정)`
-  
 **Code:** [canvas-agent-mcp](https://github.com/WooShinHui/canvas-agent-mcp)
+
+<details>
+<summary>글로 보기</summary>
 
 - **문제:** Canvas 내부는 브라우저 도구로 보이지 않아 구현, 사람 확인, 수정이 반복됨
 - **해결:** 메인 씬에 접근해 실행, 상태 조회, 클릭·드래그, 타임라인, 스크린샷을 제공하는 도구 8종 구현
 - **신뢰성:** MVC와 CLAUDE.md로 수정 범위를 명시해 에이전트 작업 범위 제한
 
-#### Whisper Editor · `작업 시간 80%↓`
+</details>
+
+</details>
+
+<details>
+<summary><b>Whisper Editor</b> · <code>약 15분 → 3분 (실측)</code></summary>
+<br />
+
+<a href="https://github.com/WooShinHui/Whisper-Editor"><img src="./asset/experience/exp-3.png" width="100%" alt="Whisper Editor. 약 15분에서 3분(실측)" /></a>
 
 **Code:** [Whisper-Editor](https://github.com/WooShinHui/Whisper-Editor)
+
+<details>
+<summary>글로 보기</summary>
 
 - **문제:** 음성에 맞춰 JSON을 수작업으로 고치며 시간 소모와 휴먼 에러 발생
 - **해결:** API 끊김을 피하려 Whisper를 로컬에서 구동하고, 원문과 음성 타이밍을 맞추는 GUI 개발
 - **결과:** 작업 시간 약 15분 → 3분 (실측), 빌드된 프로젝트의 JSON 수정만으로 양산
 
-#### DrawCall 최적화 · `21fps → 61fps`
+</details>
+
+</details>
+
+<details>
+<summary><b>DrawCall 최적화</b> · <code>21fps → 61fps</code></summary>
+<br />
+
+<a href="https://www.youtube.com/watch?v=cBksAnVZQDg"><img src="./asset/experience/exp-4.png" width="100%" alt="DrawCall 최적화. 21fps에서 61fps" /></a>
+
+**Demo:** [영상 보기](https://www.youtube.com/watch?v=cBksAnVZQDg)
+
+<details>
+<summary>글로 보기</summary>
 
 - **문제:** 색칠과 스티커가 쌓일수록 객체별 DrawCall이 누적되어 저사양 기기에서 프레임 저하
 - **해결:** 그래픽을 RenderTexture에 그린 뒤 객체를 정리해 DrawCall 누적 차단
 - **결과:** DrawCall 감소로 21fps → 61fps로 개선
 
-#### 명화퍼즐 · `외주 작업 주도 개발`
+</details>
+
+</details>
+
+<details>
+<summary><b>명화퍼즐</b> · <code>로딩 5초 → 1초</code></summary>
+<br />
+
+<img src="./asset/experience/exp-5.png" width="100%" alt="명화퍼즐. 초기 로딩 5초에서 1초" />
+
+<details>
+<summary>글로 보기</summary>
 
 - **문제:** 색칠되는 영역이 이미지로 대체되어 연속 터치가 많아질수록 레이턴시 증가, 초기 로딩 시간 증가
 - **해결:** 색칠 영역을 고유 색상과 매핑하고 알파값을 조절하여 유저들에게는 안 보이게 하였으며 이미지 대체 대신 고유 매핑 색상을 채우는 방식으로 대체
 - **결과:** 로딩 속도 5초-> 1초 개선, 레이턴시 대폭 감소
 
+</details>
 
 </details>
 
@@ -108,10 +136,10 @@ learning: Python Backend
 `RAG` `MCP` `Claude Code` `Codex` `Hooks`
 
 <p align="center">
-<a href="https://www.roblox.com/games/124965214217779"><img src="./asset/experience/fac-1.png" width="100%" alt="로블록스 게임 2종 출시. 개발 약 2주" /></a>
+<a href="https://www.roblox.com/games/124965214217779"><img src="./asset/experience/fac-1.png" width="100%" alt="로블록스 게임 2종 출시. 라이브 운영 중, 한국 급상승 인기 2위, 국내·해외 투자 제안" /></a>
 </p>
 
-<p align="center">최고 동접 <b><!--m:ccu-->1,270<!--/m-->명</b> · 유저 <b><!--m:players-->523,000<!--/m-->명</b> · 누적 플레이 <b><!--m:hours-->313,000<!--/m-->시간</b></p>
+<p align="center">총매출 <b><!--m:revenue-->₩9,200,000+<!--/m--></b> · 최고 동접 <b><!--m:ccu-->1,270<!--/m-->명</b> · 유저 <b><!--m:players-->523,000<!--/m-->명</b> · 누적 플레이 <b><!--m:hours-->313,000<!--/m-->시간</b></p>
 
 <p align="center">
 <a href="https://github.com/WooShinHui/ai_factory_portfolio/blob/main/docs/RAG_ENGINE.md"><img src="./asset/experience/fac-2.png" width="49%" alt="자료 검색 도구. 같은 질문의 토큰 27.2만에서 17.9만" /></a>
@@ -125,7 +153,7 @@ learning: Python Backend
 
 | What | Impact |
 |---|---|
-| `2026.11 ~ 현재` | AI 에이전트로 로블록스 게임 2종 출시 (개발 약 2주) · 1종이 최고 동접 **<!--m:ccu-->1,270<!--/m-->명** 달성, 유저 수 <!--m:players-->523,000<!--/m-->명 · 누적 플레이 시간 <!--m:hours-->313,000<!--/m-->시간 달성, 한국 급상승 인기 랭킹 2위, 국내 · 해외 투자사로부터 **투자 제안**  |
+| `2026.11 ~ 현재` | AI 에이전트로 로블록스 게임 2종 출시 · 1종이 최고 동접 **<!--m:ccu-->1,270<!--/m-->명** 달성, 유저 수 <!--m:players-->523,000<!--/m-->명 · 누적 플레이 시간 <!--m:hours-->313,000<!--/m-->시간 달성, 한국 급상승 인기 랭킹 2위, 국내 · 해외 투자사로부터 **투자 제안**  |
 | BM25·임베딩·리랭커 검색 도구 | (동일 질문)토큰 **27.2만 → 17.9만** |
 | 고정 6개 질문 A/B 테스트 | 총 토큰 **8~47%↓** |
 | 협업자와 개발자의 토큰 격차 축소 | **1.63배 → 1.28배** |
